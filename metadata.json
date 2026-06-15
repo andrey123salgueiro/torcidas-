@@ -1,0 +1,6 @@
+{
+  "name": "Torcidas Manager",
+  "description": "Aplicativo completo para controle de vendas, estoque, relatórios e cobranças de salgadinhos Torcidas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
